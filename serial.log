@@ -1,0 +1,8 @@
+
+=== NOVA OS kernel starting ===
+[fb] 1024x768x32 addr=0x00000000fd000000
+[pmm] frames: 131040 free KB: 519360
+[mouse] PS/2 mouse enabled
+[sched] 3 kernel threads (main + 2 workers), round-robin 50ms
+[kernel] interrupts on, entering GUI
+[gui] desktop starting
